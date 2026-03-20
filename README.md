@@ -1,6 +1,6 @@
 # 🍯 Kali Linux Honeypot Lab – PentBox on Port 443
 
-> CySA+ Project: This lab showcases defensive skills using a decoy service (honeypot) on Kali Linux to detect and observe intrusion attempts, mapping to CompTIA Security+ and CySA+ objectives around detection, logging, and threat analysis.[web:295][web:298]
+> CySA+ Project: This lab showcases defensive skills using a decoy service (honeypot) on Kali Linux to detect and observe intrusion attempts, mapping to CompTIA Security+ and CySA+ objectives around detection, logging, and threat analysis.
 
 ![Platform](https://img.shields.io/badge/Platform-Kali%20Linux-blue)
 ![Tool](https://img.shields.io/badge/Tool-PentBox%20Honeypot-orange)
@@ -21,10 +21,10 @@ The honeypot is configured to listen on TCP port **443**, and a browser connecti
 By completing this lab, you will be able to:
 
 - Identify the **inet IP** of a Linux host on interface `eth0`.  
-- Install and launch a **PentBox** honeypot on Kali Linux.[web:285][web:293]  
+- Install and launch a **PentBox** honeypot on Kali Linux.  
 - Configure the honeypot to listen on a specific TCP port (443).  
 - Generate traffic to the honeypot and observe how intrusion attempts are logged.  
-- Explain how honeypots support detection, logging, and analysis in blue-team operations.[web:295][web:298]
+- Explain how honeypots support detection, logging, and analysis in blue-team operations.
 
 ---
 
@@ -32,7 +32,7 @@ By completing this lab, you will be able to:
 
 - **OS:** Kali Linux (lab VM)  
 - **User:** `ucertify` / `root` (per lab instructions)  
-- **Tool:** PentBox 1.8 (Ruby-based security toolkit with honeypot module)[web:285][web:293]  
+- **Tool:** PentBox 1.8 (Ruby-based security toolkit with honeypot module)  
 - **Network:** `eth0` with IPv4 `inet` address (e.g., `10.1.217.52` in this run)
 
 ---
@@ -205,8 +205,8 @@ This demonstrates practical understanding of honeypot setup, traffic generation,
 
 ### CompTIA CySA+ (CS0‑003)
 
-- **1.x – Threat and vulnerability management:** Using decoy systems to detect and study attacker behavior.[web:298]  
-- **2.x – Security operations and monitoring:** Collecting and analyzing honeypot logs as part of continuous monitoring.[web:295]  
+- **1.x – Threat and vulnerability management:** Using decoy systems to detect and study attacker behavior. 
+- **2.x – Security operations and monitoring:** Collecting and analyzing honeypot logs as part of continuous monitoring.  
 - **3.x – Incident response:** Using honeypot-derived indicators (IPs, methods) to support triage and containment.
 
 ---
